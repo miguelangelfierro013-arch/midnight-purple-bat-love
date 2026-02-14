@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Midnight Purple Bat Love 🦇💜</title>
+
+<style>
+body {
+    margin: 0;
+    padding: 0;
+    background: radial-gradient(circle at top, #2b0033 0%, #0d0014 60%, #000000 100%);
+    font-family: 'Georgia', serif;
+    color: #e6ccff;
+    overflow-x: hidden;
+}
+
+/* Luz teatral */
+body::before {
+    content: "";
+    position: fixed;
+    top: -200px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 600px;
+    height: 600px;
+    background: radial-gradient(circle, rgba(128,0,128,0.4) 0%, rgba(0,0,0,0) 70%);
+    pointer-events: none;
+}
+
+/* Niebla */
+body::after {
+    content: "";
+    position: fixed;
+    width: 200%;
+    height: 200%;
+    background: radial-gradient(circle, rgba(255,255,255,0.03) 0%, transparent 70%);
+    animation: fog 20s linear infinite;
+    pointer-events: none;
+}
+
+@keyframes fog {
+    from { transform: translate(-10%, -10%); }
+    to { transform: translate(10%, 10%); }
+}
+
+#login {
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+
+input {
+    padding: 10px;
+    border: none;
+    border-radius: 5px;
+    background: #1a001f;
+    color: white;
+    font-size: 16px;
+    margin-top: 10px;
+}
+
+button {
+    margin-top: 10px;
+    padding: 8px 20px;
+    border: none;
+    background: purple;
+    color: white;
+    cursor: pointer;
+    border-radius: 5px;
+}
+
+#contenido {
+    display: none;
+    padding: 40px;
+    max-width: 800px;
+    margin: auto;
+    animation: fadeIn 3s ease-in-out forwards;
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; }
+    to { opacity: 1; }
+}
+
+h1 {
+    text-align: center;
+    margin-bottom: 30px;
+    text-shadow: 0 0 15px purple;
+}
+
+.bat {
+    position: fixed;
+    font-size: 30px;
+    animation: fly 15s linear infinite;
+    opacity: 0.4;
+}
+
+@keyframes fly {
+    from { transform: translateX(-10vw) translateY(20vh); }
+    to { transform: translateX(110vw) translateY(-20vh); }
+}
+</style>
+</head>
+
+<body>
+
+<div id="login">
+    <h2>🦇 Acceso privado 🦇</h2>
+    <input type="password" id="password" placeholder="Ingresa la contraseña">
+    <button onclick="checkPassword()">Entrar</button>
+</div>
+
+<div id="contenido">
+    <h1>Para mi Fernanda 💜</h1>
+
+<p>
+Feliz 14 de feb, mi amore,<br><br>
+
+Mi Fernanda hermosa, este es nuestro primer valentine y quería decirte que te amo. Lo que siento por ti es trve. A pesar de que estemos divididos por una pantalla, me tomé el tiempo en decirte lo que a veces las palabras cortas no alcanzan a cubrir.<br><br>
+
+Mi amor, gracias por absolutamente todo. Para mí eres la mejor noviecita del the world. Pero sobre todo, gracias por la forma en que me aceptas. Sé que no soy perfecto, pero contigo siento que puedo ser yo mismo, sin filtros, sin miedos. Te acepto con tus luces y con tus sombras, porque para mis ojos eres la mujer más hermosa en cuerpo y alma.<br><br>
+
+Aunque la distancia duela, sé que es temporal. No me importa el tiempo ni los kilómetros, porque la paz que siento cuando hablo contigo no la encuentro en ningún otro lugar. Contigo todo se siente bien. Y esa es la señal más clara de que lo nuestro es trve.<br><br>
+
+Me veo contigo en el futuro, compartiendo música, riéndonos y criticando los precios del mercado juntos de la mano. No tengo prisa (bueno sí, ya te quiero ver), pero sé que lo bueno se construye con paciencia. Te esperaré el tiempo que sea necesario porque tú vales cada segundo.<br><br>
+
+Gracias por ser mi persona especial. Aquí estoy, firme y leal, orgulloso de ser tu novio.<br><br>
+
+Te amo de verdad. Estamos lejos, pero eso no detiene lo que siento por ti.
+</p>
+
+</div>
+
+<div class="bat" style="top:10%; animation-delay: 0s;">🦇</div>
+<div class="bat" style="top:40%; animation-delay: 5s;">🦇</div>
+<div class="bat" style="top:70%; animation-delay: 10s;">🦇</div>
+
+<script>
+function checkPassword() {
+    var pass = document.getElementById("password").value;
+    if(pass === "4") {
+        document.getElementById("login").style.display = "none";
+        document.getElementById("contenido").style.display = "block";
+    } else {
+        alert("Contraseña incorrecta 🦇");
+    }
+}
+</script>
+
+</body>
+  </html>
+  
